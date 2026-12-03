@@ -1,0 +1,15 @@
+key,model,MAE,MSE,RMSE,R2,WAPE,MAPE,sMAPE,MedAE,MaxAE,EVS,Corr,Bias
+base_last,Baseline: same hour last week,3.51,42.737,6.537,0.622,36.382,34.693,33.858,1.377,68.765,0.625,0.804,-0.562
+lasso_lag,Lasso Regression,4.193,58.151,7.626,0.486,43.459,39.653,44.714,1.83,75.794,0.51,0.755,-1.66
+ridge_lag,Ridge Regression,4.193,57.515,7.584,0.491,43.463,38.787,44.389,1.838,76.051,0.517,0.755,-1.689
+lr_lag,Multiple Linear Regression,4.234,57.908,7.61,0.488,43.886,39.106,45.016,1.862,76.549,0.514,0.749,-1.709
+base_2wk,Baseline: usual pattern x last week's level,4.291,61.252,7.826,0.458,44.476,37.702,42.312,1.934,67.987,0.467,0.694,-0.988
+poly_lag,Polynomial Regression (degree 2),4.296,66.519,8.156,0.412,44.53,37.902,43.29,1.756,84.993,0.438,0.695,-1.72
+ens_lag,Ensemble (Ridge + Random Forest + Gradient Boosting),4.343,66.654,8.164,0.411,45.013,36.414,42.967,1.798,75.854,0.44,0.684,-1.817
+rf_lag,Random Forest (+ last week),4.468,74.17,8.612,0.344,46.316,35.798,43.364,1.704,76.019,0.374,0.613,-1.848
+hgb_lag,Gradient Boosting (+ last week),4.558,75.406,8.684,0.333,47.248,38.393,44.469,1.766,77.255,0.364,0.613,-1.875
+base_usual,"Baseline: usual demand (station, weekday, hour)",4.624,72.05,8.488,0.363,47.924,40.394,47.906,1.951,78.697,0.404,0.648,-2.146
+rf_nolag,Random Forest (no last week),4.699,73.989,8.602,0.346,48.704,40.438,48.747,1.992,79.649,0.383,0.623,-2.065
+slr_lag,Simple Linear Regression (last week only),4.747,62.591,7.911,0.446,49.204,66.722,56.286,3.312,73.616,0.463,0.804,-1.358
+dt_lag,Decision Tree (+ last week),4.882,83.55,9.141,0.261,50.604,42.362,48.659,2.191,73.914,0.284,0.545,-1.611
+base_avg,Baseline: always the average,6.342,117.623,10.845,-0.04,65.736,90.627,68.283,3.816,94.92,0.0,,-2.133

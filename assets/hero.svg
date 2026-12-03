@@ -1,0 +1,13 @@
+<svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg">
+<circle cx="322" cy="56" r="40" fill="#fff" opacity=".14"/><circle cx="60" cy="40" r="5" fill="#fff" opacity=".5"/><circle cx="150" cy="22" r="3" fill="#fff" opacity=".5"/>
+<rect x="0" y="198" width="400" height="42" rx="10" fill="#fff" opacity=".14"/>
+<path d="M20 220 H70 M110 220 H160 M200 220 H250 M290 220 H340" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".5"/>
+<rect x="288" y="84" width="54" height="114" rx="12" fill="#fff"/><rect x="298" y="96" width="34" height="30" rx="6" fill="#4f46e5"/>
+<polygon points="316,99 307,113 313,113 310,123 323,107 317,107" fill="#fde68a"/>
+<rect x="302" y="138" width="26" height="6" rx="3" fill="#c7d2fe"/><rect x="302" y="152" width="26" height="6" rx="3" fill="#c7d2fe"/>
+<path d="M288 168 C262 168 262 192 236 190" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M58 182 L58 160 Q58 148 72 144 L100 140 L122 116 Q128 110 138 110 L194 110 Q206 110 214 120 L234 144 L248 148 Q260 152 260 164 L260 182 Z" fill="#fff"/>
+<path d="M126 142 L144 120 L168 120 L168 142 Z" fill="#c7d2fe"/><path d="M176 120 L196 120 L214 142 L176 142 Z" fill="#c7d2fe"/>
+<circle cx="96" cy="184" r="19" fill="#1e1b4b"/><circle cx="96" cy="184" r="8" fill="#c7d2fe"/><circle cx="220" cy="184" r="19" fill="#1e1b4b"/><circle cx="220" cy="184" r="8" fill="#c7d2fe"/>
+<polygon points="168,58 148,92 164,92 156,118 190,80 172,80" fill="#fde68a" opacity=".95"/>
+</svg>

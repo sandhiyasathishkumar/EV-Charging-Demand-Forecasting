@@ -1,0 +1,82 @@
+model,actual,predicted,count
+Logistic Regression,Low,Low,1706
+Logistic Regression,Low,Medium,127
+Logistic Regression,Low,High,79
+Logistic Regression,Medium,Low,892
+Logistic Regression,Medium,Medium,1652
+Logistic Regression,Medium,High,859
+Logistic Regression,High,Low,443
+Logistic Regression,High,Medium,1022
+Logistic Regression,High,High,1220
+SVM (without PCA),Low,Low,1727
+SVM (without PCA),Low,Medium,98
+SVM (without PCA),Low,High,87
+SVM (without PCA),Medium,Low,175
+SVM (without PCA),Medium,Medium,2943
+SVM (without PCA),Medium,High,285
+SVM (without PCA),High,Low,363
+SVM (without PCA),High,Medium,1305
+SVM (without PCA),High,High,1017
+SVM (with PCA),Low,Low,1579
+SVM (with PCA),Low,Medium,263
+SVM (with PCA),Low,High,70
+SVM (with PCA),Medium,Low,82
+SVM (with PCA),Medium,Medium,2867
+SVM (with PCA),Medium,High,454
+SVM (with PCA),High,Low,107
+SVM (with PCA),High,Medium,1499
+SVM (with PCA),High,High,1079
+Decision Tree,Low,Low,1638
+Decision Tree,Low,Medium,104
+Decision Tree,Low,High,170
+Decision Tree,Medium,Low,113
+Decision Tree,Medium,Medium,2779
+Decision Tree,Medium,High,511
+Decision Tree,High,Low,273
+Decision Tree,High,Medium,1252
+Decision Tree,High,High,1160
+Random Forest,Low,Low,1706
+Random Forest,Low,Medium,86
+Random Forest,Low,High,120
+Random Forest,Medium,Low,193
+Random Forest,Medium,Medium,2700
+Random Forest,Medium,High,510
+Random Forest,High,Low,396
+Random Forest,High,Medium,1135
+Random Forest,High,High,1154
+Naive Bayes,Low,Low,1767
+Naive Bayes,Low,Medium,8
+Naive Bayes,Low,High,137
+Naive Bayes,Medium,Low,1450
+Naive Bayes,Medium,Medium,976
+Naive Bayes,Medium,High,977
+Naive Bayes,High,Low,655
+Naive Bayes,High,Medium,353
+Naive Bayes,High,High,1677
+Ensemble (voting),Low,Low,1739
+Ensemble (voting),Low,Medium,48
+Ensemble (voting),Low,High,125
+Ensemble (voting),Medium,Low,526
+Ensemble (voting),Medium,Medium,2088
+Ensemble (voting),Medium,High,789
+Ensemble (voting),High,Low,437
+Ensemble (voting),High,Medium,613
+Ensemble (voting),High,High,1635
+Baseline: same level as last week,Low,Low,1734
+Baseline: same level as last week,Low,Medium,107
+Baseline: same level as last week,Low,High,71
+Baseline: same level as last week,Medium,Low,135
+Baseline: same level as last week,Medium,Medium,2546
+Baseline: same level as last week,Medium,High,722
+Baseline: same level as last week,High,Low,187
+Baseline: same level as last week,High,Medium,756
+Baseline: same level as last week,High,High,1742
+Baseline: always Medium,Low,Low,0
+Baseline: always Medium,Low,Medium,1912
+Baseline: always Medium,Low,High,0
+Baseline: always Medium,Medium,Low,0
+Baseline: always Medium,Medium,Medium,3403
+Baseline: always Medium,Medium,High,0
+Baseline: always Medium,High,Low,0
+Baseline: always Medium,High,Medium,2685
+Baseline: always Medium,High,High,0

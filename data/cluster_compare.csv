@@ -1,0 +1,4 @@
+method,silhouette,davies_bouldin
+K-means,0.2936,1.1256
+EM (Gaussian mixture),0.1974,1.1677
+Agreement (adjusted Rand),0.3932,
